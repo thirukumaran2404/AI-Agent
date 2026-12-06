@@ -1,0 +1,8 @@
+[Model: groq/openai/gpt-oss-120b]
+**Artificial intelligence (AI) is like a computer brain that can learn, think, and make decisions—much like a person does—but it does all of this by spotting patterns in data and following rules we give it.**
+
+- **Learning:** Just as you get better at a game by practicing, AI gets better at tasks (like recognizing faces or translating languages) by looking at lots of examples.
+- **Thinking/Deciding:** After learning, it can take new information and choose what to do—such as recommending a song you might like or warning a driver about an upcoming obstacle.
+- **Doing it Automatically:** Once trained, AI can perform those tasks quickly and repeatedly without tiring, helping us with everything from voice assistants (like Siri) to self‑driving cars.
+
+In short, AI is a set of computer programs that mimic parts of human intelligence—learning, reasoning, and acting—so they can help solve problems and make our lives easier.

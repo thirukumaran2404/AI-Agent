@@ -1,0 +1,17 @@
+Chat Turn 1:
+You can iterate over a list with a simple `for` loop, which assigns each element to a variable one at a time. Inside the loop you can use that variable to process or display the item.  
+
+```python
+items = ['apple', 'milk', 'rice', 'maggi', 'mushroom', 'chat-masala']
+for item in items:
+    print(item)   # prints each food name on its own line
+```
+Chat Turn 2 (remembers Turn 1):
+Use an `if` statement inside the loop to test whether each string starts with the letter **m** (`item.startswith('m')`). Print the item only when that condition is true.
+
+```python
+items = ['apple', 'milk', 'rice', 'maggi', 'mushroom', 'chat-masala']
+for item in items:
+    if item.startswith('m'):
+        print(item)   # output: milk, maggi, mushroom
+```

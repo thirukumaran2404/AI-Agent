@@ -1,0 +1,58 @@
+1.C:\Users\boja6>ollama --version
+ollama version is 0.17.7
+
+2.
+C:\Users\boja6>ollama list
+NAME                        ID              SIZE      MODIFIED
+llama3:latest               365c0bd3c000    4.7 GB    8 months ago
+qwen3-coder:480b-cloud      e30e45586389    -         8 months ago
+gpt-oss:120b-cloud          569662207105    -         8 months ago
+deepseek-v3.1:671b-cloud    d3749919e45f    -         8 months ago
+
+C:\Users\boja6>ollama run llama3
+
+3.>>> Explain how an API works in 3 bullet points
+Here's how an API works in 3 bullet points:
+
+• **Request**: A client (e.g. a website, app, or software) sends a request to the API, specifying what data or
+functionality it wants to access. This request typically includes information such as the type of data being
+requested, the format of the data, and any authentication credentials.
+
+• **Processing**: The API receives the request and processes it according to its defined rules and logic. This may
+involve retrieving or generating data, performing calculations, or interacting with other systems. The API may
+also perform validation, error checking, and logging to ensure that the request is handled correctly.
+
+• **Response**: The API sends a response back to the client, which contains the requested data or the result of
+the requested functionality. The response may include data in a specific format (e.g. JSON, XML), error messages,
+or other relevant information. The client can then use this response to update its own data, display information
+to the user, or perform other actions.
+
+4.>>> /bye
+
+C:\Users\boja6>ollama run llama3 "Write a short Python function to check if a number is prime."
+Here is a short Python function to check if a number is prime:
+```
+def is_prime(n):
+    if n <= 1:
+        return False
+    for i in range(2, int(n ** 0.5) + 1):
+        if n % i == 0:
+            return False
+    return True
+```
+Here's an explanation of how the function works:
+
+1. If `n` is less than or equal to 1, it's not prime, so we return `False`.
+2. We start a loop from 2 to the square root of `n` (inclusive). This is because if `n` has a factor greater than
+its square root, it must also have a factor less than its square root.
+3. For each number `i` in the loop, we check if `n` is divisible by `i` using the modulo operator (`%`). If it is,
+`n` is not prime, so we return `False`.
+4. If we reach the end of the loop without finding a factor, `n` is prime, so we return `True`.
+
+You can test this function with some examples:
+```
+print(is_prime(25))  # False
+print(is_prime(23))  # True
+print(is_prime(37))  # True
+print(is_prime(48))  # False
+```

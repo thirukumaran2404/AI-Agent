@@ -1,0 +1,19 @@
+Call 1 (list):
+A Python list is an ordered collection of items that can hold values of any type and can be changed (items can be added, removed, or modified). You write a list by putting the items inside square brackets, separated by commas.  
+
+**Example**
+
+```python
+fruits = ["apple", "banana", "cherry"]
+print(fruits[1])   # outputs: banana
+```
+----------------------------------------
+Call 2 (dictionary - independent):
+A Python dictionary is a collection of **key‑value pairs**, where each unique key maps to a value. It is written with curly braces `{}` and uses colons to separate keys from values.
+
+```python
+# Example: a simple dictionary storing a person's info
+person = {"name": "Alice", "age": 30}
+print(person["name"])   # Output: Alice
+```
+----------------------------------------
