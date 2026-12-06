@@ -1,0 +1,27 @@
+[
+  {
+    "ticket_id": "T1",
+    "category": "Billing",
+    "reason": "The customer reports a duplicate subscription charge."
+  },
+  {
+    "ticket_id": "T2",
+    "category": "Technical Support",
+    "reason": "The application crashes during photo upload."
+  },
+  {
+    "ticket_id": "T3",
+    "category": "Account Access",
+    "reason": "The customer cannot receive the password reset email."
+  },
+  {
+    "ticket_id": "T4",
+    "category": "Shipping",
+    "reason": "The order is delayed and still shown as in transit."
+  },
+  {
+    "ticket_id": "T5",
+    "category": "Refund",
+    "reason": "The customer returned the item and is waiting for the refund."
+  }
+]

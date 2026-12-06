@@ -1,0 +1,6 @@
+ticket_id,ticket_text,ground_truth_label
+T1,I was charged ₹999 twice for my monthly subscription. Please check my payment history.,Billing
+T2,The mobile application crashes every time I try to upload a photo.,Technical Support
+T3,I forgot my password and I am not receiving the password reset email.,Account Access
+T4,"My order was supposed to arrive yesterday, but the tracking page still says it is in transit.",Shipping
+T5,"I returned my headphones last week, but I haven't received my money back.",Refund

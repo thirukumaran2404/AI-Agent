@@ -1,0 +1,4 @@
+=== Day 02 evaluation ===
+Zero-shot   : 5/5 (100%)
+Few-shot    : 5/5 (100%)
+Valid JSON  : 5/5 (100%)

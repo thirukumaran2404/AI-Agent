@@ -1,0 +1,6 @@
+ticket_id,predicted_category,reason,correct
+T1,Billing,The customer reports being charged twice.,Yes
+T2,Technical Support,The application crashes during photo upload.,Yes
+T3,Account Access,The customer cannot reset or access the account.,Yes
+T4,Shipping,The issue concerns a delayed/in-transit order.,Yes
+T5,Refund,The customer returned an item and is waiting for money back.,Yes

@@ -1,0 +1,6 @@
+ticket_id,predicted_category,reason,correct
+T1,Billing,Duplicate subscription charge is a payment issue.,Yes
+T2,Technical Support,An app crash is a technical problem.,Yes
+T3,Account Access,Password reset failure prevents account access.,Yes
+T4,Shipping,The ticket is about order transit/delivery status.,Yes
+T5,Refund,The customer is waiting for a refund after a return.,Yes
