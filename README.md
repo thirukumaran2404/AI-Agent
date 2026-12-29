@@ -6,7 +6,7 @@ Hands-on exercises for working with Large Language Models: local models with Oll
 
 ```
 AI_Agent/
-├── day-01/
+├── day1/
 │   ├── groq/
 │   │   ├── 01_groq_demo.py              + 01_groq_demo_output.txt
 │   │   ├── 02_groq_system_prompt.py     + 02_groq_system_prompt_output.txt
@@ -15,7 +15,7 @@ AI_Agent/
 │   └── ollama/
 │       ├── windows_powershell_guide.md
 │       └── session_output.txt
-├── day-02/
+├── day2/
 │   ├── README.md                        (full write-up)
 │   ├── prompts.md
 │   ├── test_tickets.csv
@@ -23,12 +23,11 @@ AI_Agent/
 │   ├── few_shot_results.csv
 │   ├── json_results.json
 │   └── evaluate.py                      + evaluation_output.txt
-├── day-03/
+├── day3/
 │   └── RAG_Skyharbor.ipynb              (RAG help-desk notebook)
-├── day-04/
+├── day4/
 │   └── Tool_calling-Model_Context_Potocol.ipynb   (tool calling + MCP notebook)
-├── requirements.txt
-└── .gitignore
+└── requirements.txt
 ```
 
 ## Setup
@@ -53,26 +52,34 @@ export GROQ_API_KEY="your-key"   # Windows PowerShell: $env:GROQ_API_KEY="your-k
 | `04_groq_request_api.py` | Raw REST call with `requests` |
 
 ```bash
-cd day-01/groq
+cd day1/groq
 python 01_groq_demo.py
 ```
 
-Ollama (local models): see [day-01/ollama/windows_powershell_guide.md](https://github.com/thirukumaran2404/AI-Agent/blob/main/day-01/ollama/windows_powershell_guide.md).
+Ollama (local models): see [day1/ollama/windows_powershell_guide.md](https://github.com/thirukumaran2404/AI-Agent/blob/main/day1/ollama/windows_powershell_guide.md).
+
+To save a script's output to a file (run inside `day1/groq`; repeat for scripts 02 to 04):
+
+```bash
+python 01_groq_demo.py > 01_groq_demo_output.txt
+```
+
+On Windows, first run `$env:PYTHONIOENCODING="utf-8"` in PowerShell.
 
 ## Day 02 — Prompting for ticket classification
 
 Five fictional support tickets are classified with zero-shot, few-shot and JSON prompts. Both prompt styles scored 5/5 and all JSON replies were valid.
 
 ```bash
-cd day-02
+cd day2
 python evaluate.py
 ```
 
-Read the full write-up in [day-02/README.md](https://github.com/thirukumaran2404/AI-Agent/blob/main/day-02/README.md).
+Read the full write-up in [day2/README.md](https://github.com/thirukumaran2404/AI-Agent/blob/main/day2/README.md).
 
 ## Day 03 — Retrieval-Augmented Generation (RAG): SkyHarbor Airships Help Desk
 
-**Notebook:** [`day-03/RAG_Skyharbor.ipynb`](day-03/RAG_Skyharbor.ipynb)
+**Notebook:** [`day3/RAG_Skyharbor.ipynb`](day3/RAG_Skyharbor.ipynb)
 
 **Scenario:** SkyHarbor Airships runs luxury helium-airship voyages between coastal cities. Its help-desk bot must answer passenger questions about double bookings, weather holds, cabin changes and pets, using **only** the company's five official policies (AIR-01 to AIR-05).
 
@@ -121,14 +128,14 @@ Work in pairs (about 30 minutes): one partner runs the notebook while the other 
 
 ```bash
 pip install torch transformers sentence-transformers accelerate jupyter
-jupyter notebook day-03/RAG_Skyharbor.ipynb
+jupyter notebook day3/RAG_Skyharbor.ipynb
 ```
 
 Run the cells in order. The notebook can also be uploaded to Kaggle with GPU and internet enabled.
 
 ## Day 04 — Tool Calling & Model Context Protocol (MCP)
 
-**Notebook:** [`day-04/Tool_calling-Model_Context_Potocol.ipynb`](day-04/Tool_calling-Model_Context_Potocol.ipynb)
+**Notebook:** [`day4/Tool_calling-Model_Context_Potocol.ipynb`](day4/Tool_calling-Model_Context_Potocol.ipynb)
 
 **Driving question:** How can an LLM access live information and external capabilities without being retrained?
 
@@ -194,7 +201,7 @@ About 30 minutes. Extend the assistant without modifying the host or execution a
 
 ```bash
 pip install --upgrade "mcp[cli]" torch transformers jsonschema accelerate jupyter
-jupyter notebook day-04/Tool_calling-Model_Context_Potocol.ipynb
+jupyter notebook day4/Tool_calling-Model_Context_Potocol.ipynb
 ```
 
 Run the cells in order. The server code uses `mcp.server.mcpserver`, so a recent MCP SDK version is needed. The notebook can also run on Kaggle with GPU and internet enabled.
@@ -202,4 +209,4 @@ Run the cells in order. The server code uses `mcp.server.mcpserver`, so a recent
 ## Notes
 
 - Never commit API keys. Use environment variables.
-- Output files are saved sample runs; model replies will vary slightly each time.
+- Model replies may differ between runs.
